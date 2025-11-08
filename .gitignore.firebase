@@ -1,0 +1,12 @@
+# ⚠️ IMPORTANT: Add this file to your project root
+
+# Ignore environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Firebase Service Account
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
