@@ -230,7 +230,7 @@ export default function PromptDetail() {
   return (
     <>
       <Toaster position="top-center" />
-      <div className="min-h-screen bg-linear-to-br from-slate-50 via-blue-50 to-sky-50">
+      <div className="min-h-screen bg-white">
         <div className="relative bg-linear-to-br from-blue-600 via-blue-500 to-blue-400 text-white py-8 md:py-16 overflow-hidden">
           <div className="absolute inset-0 opacity-10">
             <div className="absolute top-0 right-0 w-64 md:w-96 h-64 md:h-96 bg-white rounded-full blur-3xl animate-pulse"></div>

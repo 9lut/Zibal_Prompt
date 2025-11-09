@@ -41,7 +41,7 @@ export default function Home() {
 
   return (
     <>
-      <div className="min-h-screen">
+      <div className="min-h-screen bg-white">
       {/* Hero Section - Enhanced */}
       <div className="relative bg-linear-to-br from-sky-600 via-sky-500 to-sky-400 text-white overflow-hidden">
         {/* Animated Background */}

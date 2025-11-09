@@ -80,7 +80,7 @@ export default function PromptPage() {
 
   return (
     <>
-      <div className="min-h-screen bg-linear-to-br from-slate-50 via-blue-50 to-sky-50">
+      <div className="min-h-screen bg-white">
         {/* Hero Header */}
         <div className="bg-linear-to-br from-sky-600 via-sky-500 to-sky-400 text-white py-16">
           <div className="container mx-auto px-4">
